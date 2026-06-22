@@ -109,7 +109,7 @@ Maintenance Recommendations
 ### Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/PredictX-AI.git
+git clone https://github.com/kruthikashivannagari/PredictX-AI.git
 ```
 
 ### Navigate to Project Directory
